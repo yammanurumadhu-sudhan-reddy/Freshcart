@@ -1,0 +1,161 @@
+
+.onboarding-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: #eaf6eb;
+}
+
+.onboarding-card {
+  width: 100%;
+  max-width: 390px;
+  min-height: 760px;
+  background: #ffffff;
+  border-radius: 28px;
+  padding: 22px 24px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+}
+
+.status-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: #111;
+}
+
+.onboarding-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.onboarding-text {
+  text-align: center;
+  margin-top: 85px;
+}
+
+.onboarding-text h1 {
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: #171717;
+}
+
+.onboarding-text .highlight {
+  color: #086b2a;
+}
+
+.onboarding-text p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #666;
+  margin-top: 18px;
+  max-width: 290px;
+}
+
+.illustration {
+  font-size: 150px;
+  padding: 30px;
+  animation: appear 0.4s ease;
+}
+
+.onboarding-image {
+  width: 100%;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f1f9f1;
+  border-radius: 20px;
+  margin-bottom: 30px;
+}
+
+.onboarding-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.onboarding-bottom {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  padding-bottom: 45px;
+}
+
+.onboarding-dots {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #d5d5d5;
+}
+
+.dot.active {
+  background: #078d35;
+}
+
+.onboarding-btn {
+  width: 100%;
+  height: 48px;
+  background: #079b3c;
+  border: none;
+  border-radius: 9px;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.onboarding-btn:hover {
+  background: #087d32;
+}
+
+.skip-text {
+  background: transparent;
+  border: none;
+  color: #555;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+@media (max-width: 480px) {
+  .onboarding-page {
+    padding: 0;
+    background: white;
+  }
+
+  .onboarding-card {
+    min-height: 100vh;
+    border-radius: 0;
+    box-shadow: none;
+  }
+}
+
+@media (max-height: 700px) {
+  .onboarding-text {
+    margin-top: 45px;
+  }
+
+  .onboarding-image {
+    height: 250px;
+  }
+
+  .onboarding-bottom {
+    padding-bottom: 20px;
+  }
+}
